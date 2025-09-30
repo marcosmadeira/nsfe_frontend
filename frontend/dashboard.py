@@ -4,7 +4,9 @@ import pandas as pd
 import os
 from streamlit_extras.metric_cards import style_metric_cards
 
-API_URL = "http://localhost:8001/api/dashboard/patrimonium/kpis/"
+# API_URL = "http://localhost:8001/api/dashboard/patrimonium/kpis/"
+
+API_URL = os.getenv('VITE_DJANGO_BACKEND_URL')
 
 st.set_page_config(page_title="Alivee Dashboard", layout="wide")
 
@@ -12,7 +14,7 @@ st.title("Indicadores - Plataforma Alivee")
 
 # --- Carregar dados da API ---
 try:
-    response = requests.get(API_URL)
+    response = requests.get(f"{API_URL}/api/dashboard/patrimonium/kpis/")
     data = response.json()
 except Exception as e:
     st.error(f"Erro ao carregar dados da API: {e}")
