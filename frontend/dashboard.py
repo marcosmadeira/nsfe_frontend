@@ -581,7 +581,7 @@ for alerta, tipo in alertas:
 st.markdown("""
 <div style="background-color: #0E1117; padding: 15px; border-radius: 10px; margin-top: 30px; text-align: center;">
     <p style="color: #B0B0B0; margin: 0;">Alivee Dashboard - Plataforma de Automação Fiscal</p>
-    <p style="color: #B0B0B0; margin: 0;">Desenvolvido por: Sua Empresa | © 2025 Todos os direitos reservados</p>
+    <p style="color: #B0B0B0; margin: 0;">Desenvolvido por: 3MX Consultoria de T.I | © 2025 Todos os direitos reservados</p>
 </div>
 """, unsafe_allow_html=True)
 
