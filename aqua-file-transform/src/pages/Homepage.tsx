@@ -81,7 +81,7 @@ const Homepage = () => {
                   variant="outline" 
                   size="lg" 
                   className="text-lg px-8 py-6"
-                  onClick={() => window.open('https://wa.me/5511982520721?text=Olá! Gostaria de saber mais informações sobre o Alivee, pode me ajudar?', '_blank')}
+                  onClick={() => window.open('https://wa.me/5511976860267?text=Olá! Gostaria de saber mais informações sobre o Alivee, pode me ajudar?', '_blank')}
                 >
                   <MessageSquare className="w-5 h-5 mr-2" />
                   Começar gratuitamente

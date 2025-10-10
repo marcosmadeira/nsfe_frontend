@@ -145,7 +145,10 @@ const Index = () => {
                   <FileText className="w-8 h-8 text-primary-foreground" />
                 </div>
                 <h3 className="text-2xl font-semibold text-foreground mb-4">
-                  Automação de NFS-e com Inteligência Artificial
+                  Alivee
+                </h3>
+                <h3 className="text-2xl font-semibold text-foreground mb-4">
+                  Automação de NFS-e para sistema Domínio com I.A
                 </h3>
                 {/* <p className="text-muted-foreground mb-8">
                   Selecione ou arraste seu arquivo PDF para começar a conversão

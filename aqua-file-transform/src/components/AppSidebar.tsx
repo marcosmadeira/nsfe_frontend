@@ -35,8 +35,20 @@ import { LogOut } from "lucide-react";
 
 const mainNavItems = [
   { 
-    title: "Início", 
+    title: "Automação NFS-e", 
     url: "/dashboard", 
+    icon: Home,
+    description: "Faça upload de arquivos PDF",
+  },
+   { 
+    title: "Emissor NFS-e Nacional", 
+    url: "/emissornfse", 
+    icon: Home,
+    description: "Faça upload de arquivos PDF",
+  },
+     { 
+    title: "Corrigir Erros Importação", 
+    url: "/fixerros", 
     icon: Home,
     description: "Faça upload de arquivos PDF",
   },
@@ -65,12 +77,18 @@ const mainNavItems = [
 //     description: "Suporte e atendimento",
 //     hasNotification: true
 //   },
-  { 
-    title: "Analytics", 
-    url: "/analytics", 
-    icon: BarChart3,
-    description: "Relatórios e métricas"
-  },
+// { 
+//     title: "Sped Fiscal", 
+//     url: "/sped_upload", 
+//     icon: Home,
+//     description: "Faça upload de arquivos PDF",
+//   },
+  // { 
+  //   title: "Analytics", 
+  //   url: "/analytics", 
+  //   icon: BarChart3,
+  //   description: "Relatórios e métricas"
+  // },
   //   { 
   //   title: "Emitir NFS", 
   //   url: "/emitir-nfse", 
