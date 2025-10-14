@@ -773,7 +773,7 @@ onDragLeave={handleDragLeave}
 isDragging ? "scale-110 text-primary" : "text-muted-foreground"
 )} />
 <p className="text-sm font-medium text-center mb-1">
-{isDragging ? "Solte os arquivos aqui" : "Clique ou arraste arquivos PDF"}
+{isDragging ? "Solte os arquivos aqui" : "Arraste aqui seus arquivos de NFS-e"}
 </p>
 <p className="text-xs text-muted-foreground">Máximo de 50 arquivos por projeto</p>
 
