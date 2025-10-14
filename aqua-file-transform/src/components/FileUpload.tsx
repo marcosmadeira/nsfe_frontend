@@ -1096,7 +1096,7 @@ onClick={() => setViewMode(viewMode === "grid" ? "list" : "grid")}
 <DialogTrigger asChild>
 <Button className="bg-blue-600 hover:bg-blue-700">
 <Plus className="w-4 h-4 mr-2" />
-Novo Projeto
+Novo Cliente
 </Button>
 </DialogTrigger>
 
@@ -1104,10 +1104,10 @@ Novo Projeto
 <DialogHeader>
 <DialogTitle className="flex items-center gap-2">
 <FolderPlus className="h-5 w-5 text-blue-600" />
-Criar Novo Projeto
+Criar Novo Cliente
 </DialogTitle>
 <DialogDescription>
-Crie um novo projeto para organizar e processar seus arquivos PDF.
+Crie um novo cliente para organizar e processar seus arquivos PDF.
 </DialogDescription>
 </DialogHeader>
 
