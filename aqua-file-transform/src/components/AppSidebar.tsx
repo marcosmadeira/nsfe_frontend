@@ -40,18 +40,18 @@ const mainNavItems = [
     icon: Home,
     description: "Faça upload de arquivos PDF",
   },
-   { 
-    title: "Emissor NFS-e Nacional", 
-    url: "/emissornfse", 
-    icon: Home,
-    description: "Faça upload de arquivos PDF",
-  },
-     { 
-    title: "Corrigir Erros Importação", 
-    url: "/fixerros", 
-    icon: Home,
-    description: "Faça upload de arquivos PDF",
-  },
+  //  { 
+  //   title: "Emissor NFS-e Nacional", 
+  //   url: "/emissornfse", 
+  //   icon: Home,
+  //   description: "Faça upload de arquivos PDF",
+  // },
+  //    { 
+  //   title: "Corrigir Erros Importação", 
+  //   url: "/fixerros", 
+  //   icon: Home,
+  //   description: "Faça upload de arquivos PDF",
+  // },
   // { 
   //   title: "Validação XML", 
   //   url: "/xml-validation", 
