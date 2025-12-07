@@ -116,29 +116,59 @@ const [taskId, setTaskId] = useState<string | null>(null);
       if (data.state === "SUCCESS") {
         const zipUrl = data.meta?.zip_id ? `${backendUrl}/download-zip/${data.meta.zip_id}/` : null;
         if (zipUrl) {
-          toast(`Processamento ${taskId} concluído!`, {
-          description: "Clique no botão Donwload.",
-          duration: Infinity, // <- permanece até o usuário interagir
-          action: {
-            label: "Download",
-            onClick: () => {
-              window.open(zipUrl, "_blank");
-              // toast.dismiss(); // opcional: fecha o toast após clique
+          // Inicia o download automático
+          try {
+            const token = localStorage.getItem("access_token");
+            const downloadResponse = await fetch(zipUrl, {
+              method: "GET",
+              headers: {
+                "Authorization": `Bearer ${token}`,
+              },
+            });
+
+            if (downloadResponse.ok) {
+              const blob = await downloadResponse.blob();
+              const downloadUrl = window.URL.createObjectURL(blob);
+              const a = document.createElement("a");
+              a.href = downloadUrl;
+              a.download = `arquivo-${taskId}.zip`;
+              document.body.appendChild(a);
+              a.click();
+              a.remove();
+              window.URL.revokeObjectURL(downloadUrl);
               
-            },
-          },
-        });
+              // Notificação de sucesso com download automático
+              toast.success(`Processamento ${taskId} concluído! Download iniciado automaticamente.`, {
+                duration: 5000,
+              });
+            } else {
+              throw new Error("Falha ao baixar o arquivo");
+            }
+          } catch (error) {
+            console.error("Erro no download automático:", error);
+            // Fallback para download manual se o automático falhar
+            toast(`Processamento ${taskId} concluído!`, {
+              description: "Clique no botão Download.",
+              duration: Infinity,
+              action: {
+                label: "Download",
+                onClick: () => {
+                  window.open(zipUrl, "_blank");
+                },
+              },
+            });
+          }
         }
       } else if (data.state === "FAILURE") {
         toast.error("Erro ao processar seus arquivos.");
       } else {
         setTimeout(() => checkTaskStatus(taskId, jobId), 3000); // Continua checando
       }
-    } catch (err) {
-      console.error("Erro ao verificar status:", err);
-      toast.error("Erro ao consultar status da tarefa.");
-    }
-  };
+      } catch (err) {
+        console.error("Erro ao verificar status:", err);
+        toast.error("Erro ao consultar status da tarefa.");
+      }
+      };
 
     // End checkTaskStatus
     const startConversion = async () => {

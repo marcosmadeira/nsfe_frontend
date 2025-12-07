@@ -22,6 +22,11 @@ import Auth from "./pages/Auth";
 import Homepage from "@/pages/Homepage";
 import XmlValidation from "./pages/XmlValidation";
 import ApiIntegration from "./pages/ApiIntegration";
+import { useFileUpload } from './hooks/useFileUpload';
+// import { useSPEDComparison } from './hooks/useSPEDComparison';
+// import SPEDUploader from './components/SPEDUploader';
+import ComparisonResult from './components/ComparisonResult';
+import LoadingSpinner from './components/LoadingSpinner';
 
 
 
@@ -62,6 +67,14 @@ export default function App() {
                   </PrivateRoute>
                 }
               />
+              {/* <Route
+                path="/sped_upload"
+                element={
+                  <PrivateRoute>
+                    <MainLayout><SPEDUploader onFileSelect={undefined} type={undefined} label={undefined} /></MainLayout>
+                  </PrivateRoute>
+                }
+              /> */}
               
               <Route
                 path="/xml-validation"
