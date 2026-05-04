@@ -1195,16 +1195,16 @@ onFileSelect={handleFileSelect}
 <div className="rounded-full bg-blue-100 p-4 mb-4">
 <FolderPlus className="w-10 h-10 text-blue-600" />
 </div>
-<h3 className="text-xl font-semibold mb-2 text-slate-800">Nenhum projeto criado</h3>
+<h3 className="text-xl font-semibold mb-2 text-slate-800">Nenhum cliente criado</h3>
 <p className="text-slate-600 text-center mb-6 max-w-md">
-Comece a organizar e processar seus arquivos PDF criando seu primeiro projeto.
+Comece a organizar e processar seus arquivos PDF criando seu primeiro cliente.
 </p>
 
 <Dialog open={isCreateDialogOpen} onOpenChange={setIsCreateDialogOpen}>
 <DialogTrigger asChild>
 <Button className="bg-blue-600 hover:bg-blue-700">
 <Plus className="w-4 h-4 mr-2" />
-Criar Primeiro Projeto
+Criar Primeiro Cliente
 </Button>
 </DialogTrigger>
 </Dialog>

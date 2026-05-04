@@ -148,7 +148,11 @@ const Index = () => {
                   Alivee
                 </h3>
                 <h3 className="text-2xl font-semibold text-foreground mb-4">
-                  Automação de NFS-e para sistema Domínio com I.A
+                    Agora com validação avançada de valores extraídos
+                  
+                  <h2 className="text-2xl font-semibold text-foreground mb-4">
+                    Garantia de Compliance Fiscal para sua operação
+                  </h2>
                 </h3>
                 {/* <p className="text-muted-foreground mb-8">
                   Selecione ou arraste seu arquivo PDF para começar a conversão

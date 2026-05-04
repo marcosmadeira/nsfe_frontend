@@ -6,7 +6,7 @@ export async function callDjangoBackend(
 ) {
   const backendUrl = import.meta.env.VITE_DJANGO_BACKEND_URL;
   const url = `${backendUrl}${endpoint}`;
-  // console.log("Calling backend URL:", url);
+  console.log("Calling backend URL:", url);
 
   const accessToken = localStorage.getItem("access_token");
   // console.log("Access token usado:", accessToken);
